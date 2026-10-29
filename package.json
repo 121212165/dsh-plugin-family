@@ -56,7 +56,9 @@
     "test": "node --test --experimental-test-coverage \"test/*.test.ts\"",
     "typecheck": "tsc --noEmit",
     "check": "npm run typecheck && npm test && npm run build",
-    "prepublishOnly": "npm run check"
+    "prepublishOnly": "npm run check",
+    "catalog:check": "node scripts/catalog.mjs --check",
+    "catalog:sync": "node scripts/catalog.mjs --sync .."
   },
   "keywords": [
     "dsh",

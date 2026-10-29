@@ -1,6 +1,8 @@
 # dsh-plugin-family
 
-DeepSeek Harness（dsh）插件家族总目录 —— **22 个插件，按工作流组织，全部零配置原则：选上就能用，不填表单、不学格式**。
+<!-- catalog:lead:start -->
+DeepSeek Harness（dsh）插件家族总目录 —— **25 个插件，按工作流组织，全部零配置原则：选上就能用，不填表单、不学格式**。
+<!-- catalog:lead:end -->
 
 一条命令安装任意插件：
 
@@ -10,14 +12,17 @@ dsh plugin --profile web add github:121212165/<仓库名>
 
 ## ⭐ 明星插件（先看这三个）
 
+<!-- catalog:featured:start -->
 | 插件 | 一句话 | 入口 |
 |---|---|---|
 | [dsh-plugin-ide-hub](https://github.com/121212165/dsh-plugin-ide-hub) | 一个入口管住所有编码 IDE：8 个 IDE 零 API 盘点（含 Trae / Qoder / CatPaw 国产适配）、用量统计、会话一键恢复、规则一份本体多 IDE 下发 | `/ide-hub` `/hub-usage` `/hub-sessions` `/hub-init` `/today` |
 | [dsh-plugin-task-forge](https://github.com/121212165/dsh-plugin-task-forge) | 把大白话编译成任务书，跨窗口 AI 无损交接：回读握手逼出理解损耗，缺口闭环、版本号跨窗口唯一权威 | `/forge` `/relay` `/ack` `/answer` `/forge-list` |
 | [dsh-plugin-quota](https://github.com/121212165/dsh-plugin-quota) | 实时用量仪表 + 下一步预估 + 预算刹车：每回合给模型一行实时 token/花费仪表，模型自己看得见、自己刹 | `/qm` `/qm-top` `quota_meter` 工具 |
+<!-- catalog:featured:end -->
 
 ## 全家族清单
 
+<!-- catalog:list:start -->
 ### 会话与知识库
 
 | 插件 | 一句话 | 入口 |
@@ -49,6 +54,7 @@ dsh plugin --profile web add github:121212165/<仓库名>
 | [tool-trace](https://github.com/121212165/dsh-plugin-tool-trace) | 工具调用追踪：做了什么、慢在哪，只记大小不记内容 | `/tools-stats` |
 | [error-radar](https://github.com/121212165/dsh-plugin-error-radar) | 错误率/连败/p95 雷达，区分"系统性故障"和"抖动" | `/radar` `/health` |
 | [cache-guard](https://github.com/121212165/dsh-plugin-cache-guard) | 前缀缓存健康守卫：检测前缀被改写导致的缓存失效多花钱，提醒模型住手 | `/health` `cache_status` |
+| [prompt-optimize](https://github.com/121212165/dsh-plugin-prompt-optimize) | 提示词审查与改写：8 条本地规则出问题清单，模板重排生成改写稿（vault 存、本插件审） | `/opt` `prompt_review` `prompt_rewrite` |
 
 ### 扫描与研究
 
@@ -56,6 +62,7 @@ dsh plugin --profile web add github:121212165/<仓库名>
 |---|---|---|
 | [deep-scan](https://github.com/121212165/dsh-plugin-deep-scan) | GitHub 赛道深度扫描器：多词四通道搜索 + 自动挖 topic 迭代，止损规则内置 | `/deep-scan` `deep_scan` |
 | [eco-scan](https://github.com/121212165/dsh-plugin-eco-scan) | dsh 插件生态市场扫描器：topic 全仓 + npm 周下载差值 + 增长评分 | `/eco-scan` `eco_scan` |
+| [local-deep-search](https://github.com/121212165/dsh-plugin-local-deep-search) | 本地文档多轮挖词深检索：带行号、可回溯引用的 Markdown 报告，全程不联网 | `/local-research` `local_deep_search` |
 
 ### 编排与界面
 
@@ -64,6 +71,13 @@ dsh plugin --profile web add github:121212165/<仓库名>
 | [task-forge](https://github.com/121212165/dsh-plugin-task-forge) ⭐ | 大白话 → 任务书 → 跨窗口无损交接（回读握手） | `/forge` |
 | [ide-hub](https://github.com/121212165/dsh-plugin-ide-hub) ⭐ | 跨 IDE 统一管理层（8 适配器含国产） | `/ide-hub` |
 | [family-cards](https://github.com/121212165/dsh-plugin-family-cards) | 家族 11 个工具的 web UI 卡片渲染器（补官方 Client 不消费 presentCall 的缺口） | 自动渲染 |
+
+### 构建与开发工具
+
+| 插件 | 一句话 | 入口 |
+|---|---|---|
+| [plugin-forge](https://github.com/121212165/dsh-plugin-plugin-forge) | 插件脚手架：生成过 verify-plugin.mjs 的新插件骨架，validate 模式点名现有插件缺什么 | `/forge` `forge_new` `forge_check` |
+<!-- catalog:list:end -->
 
 ## 推荐工作流组合
 
