@@ -70,7 +70,7 @@ dsh plugin --profile web add github:121212165/<仓库名>
 |---|---|---|
 | [task-forge](https://github.com/121212165/dsh-plugin-task-forge) ⭐ | 大白话 → 任务书 → 跨窗口无损交接（回读握手） | `/forge` |
 | [ide-hub](https://github.com/121212165/dsh-plugin-ide-hub) ⭐ | 跨 IDE 统一管理层（8 适配器含国产） | `/ide-hub` |
-| [family-cards](https://github.com/121212165/dsh-plugin-family-cards) | 家族 11 个工具的 web UI 卡片渲染器（补官方 Client 不消费 presentCall 的缺口） | 自动渲染 |
+| [family-cards](https://github.com/121212165/dsh-plugin-family-cards) | 家族工具的 web UI 卡片渲染器（覆盖家族目录声明的工具调用） | 自动渲染 |
 
 ### 构建与开发工具
 
