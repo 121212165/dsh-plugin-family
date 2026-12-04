@@ -1,10 +1,14 @@
 name: dist-guard
-on: [push, workflow_dispatch]
+on: [push, pull_request, workflow_dispatch]
 jobs:
   guard:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: 121212165/dsh-plugin-family-cards
+          path: family-cards
       - uses: actions/setup-node@v4
         with:
           node-version: 25
@@ -13,6 +17,10 @@ jobs:
         run: npm run check
       - name: fail if family README drifted from package metadata
         run: npm run catalog:check
+      - name: fail if family cards omit catalog-declared tool calls
+        run: npm --prefix family-cards run check
+        env:
+          DSH_FAMILY_CATALOG: ${{ github.workspace }}/catalog.json
       - name: fail if committed lib/ drifted from source
         run: |
           git add -A lib
